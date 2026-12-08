@@ -1,0 +1,7 @@
+<launch>
+  <arg name="config_file" default="$(dirname)/../config/livox_multi_lidar.yaml" />
+  <node pkg="livox_multi_lidar_driver" type="livox_multi_lidar_driver_node"
+        name="livox_multi_lidar" output="screen" required="true">
+    <param name="config_file" type="string" value="$(arg config_file)" />
+  </node>
+</launch>

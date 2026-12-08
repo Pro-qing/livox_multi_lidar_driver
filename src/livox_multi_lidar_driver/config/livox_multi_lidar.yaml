@@ -1,0 +1,18 @@
+# 示例地址，部署时填写实际 IP。 / Replace these example IPs with the deployment addresses.
+receivers:
+  - host_ip: 192.168.86.15
+    lidars:
+      - model: mid360
+        ip: 192.168.86.205
+        point_topic: /points_16
+        frame_id: velodyne
+        publish_freq: 10.0
+        imu_topic: /imu_mid360
+  - host_ip: 192.168.87.15
+    lidars:
+      - model: mid360s
+        ip: 192.168.87.206
+        point_topic: /points_mid
+        frame_id: velodyne_mid
+        publish_freq: 10.0
+        imu_topic: /imu_livox

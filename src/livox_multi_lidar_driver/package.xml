@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>livox_multi_lidar_driver</name>
+  <version>0.1.0</version>
+  <description>ROS 1 driver for MID-360 and MID-360S LiDARs on multiple receiver IPs.</description>
+  <maintainer email="autoware-maintainers@localhost.localdomain">Autoware workspace maintainers</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <!-- SDK2, yaml-cpp and JsonCpp are built from third_party. / 三个库均由包内 third_party 源码构建。 -->
+  <depend>roscpp</depend>
+  <depend>sensor_msgs</depend>
+  <exec_depend>roslaunch</exec_depend>
+</package>

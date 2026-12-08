@@ -1,0 +1,31 @@
+# 每个接收 IP 混接两个型号。 / Each receiver IP serves one LiDAR of each model.
+# 示例地址，部署时填写实际 IP。 / Replace these example IPs with the deployment addresses.
+receivers:
+  - host_ip: 192.168.86.15
+    lidars:
+      - model: mid360
+        ip: 192.168.86.205
+        point_topic: /points_mid360_1
+        frame_id: mid360_1
+        publish_freq: 10.0
+        imu_topic: /imu_mid360_1
+      - model: mid360s
+        ip: 192.168.86.206
+        point_topic: /points_mid360s_1
+        frame_id: mid360s_1
+        publish_freq: 10.0
+        imu_topic: /imu_mid360s_1
+  - host_ip: 192.168.87.15
+    lidars:
+      - model: mid360
+        ip: 192.168.87.205
+        point_topic: /points_mid360_2
+        frame_id: mid360_2
+        publish_freq: 10.0
+        imu_topic: /imu_mid360_2
+      - model: mid360s
+        ip: 192.168.87.206
+        point_topic: /points_mid360s_2
+        frame_id: mid360s_2
+        publish_freq: 10.0
+        imu_topic: /imu_mid360s_2
